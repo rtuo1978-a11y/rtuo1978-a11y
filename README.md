@@ -73,11 +73,6 @@ Je suis passionnée par la résolution des problèmes sociaux : je crois que la 
 ### Mon activité sur GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rtuo1978-a11y&show_icons=true&hide_border=true&bg_color=131A3A&title_color=F4A6C6&text_color=EEF0F6&icon_color=F6C945&locale=fr" alt="Mes statistiques GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rtuo1978-a11y&layout=compact&hide_border=true&bg_color=131A3A&title_color=F4A6C6&text_color=EEF0F6&locale=fr" alt="Mes langages les plus utilisés">
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=rtuo1978-a11y&hide_border=true&background=131A3A&ring=E2558F&fire=F6C945&currStreakLabel=F4A6C6&sideLabels=F4A6C6&currStreakNum=EEF0F6&sideNums=EEF0F6&dates=C7CAD6&stroke=1B2450&locale=fr" alt="Mes jours de contribution d'affilée">
 </p>
 
